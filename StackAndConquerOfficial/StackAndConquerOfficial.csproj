@@ -1,0 +1,250 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\Cards\png\10_of_clubs.png" />
+    <None Remove="Assets\Cards\png\10_of_diamonds.png" />
+    <None Remove="Assets\Cards\png\10_of_hearts.png" />
+    <None Remove="Assets\Cards\png\10_of_spades.png" />
+    <None Remove="Assets\Cards\png\2_of_clubs.png" />
+    <None Remove="Assets\Cards\png\2_of_diamonds.png" />
+    <None Remove="Assets\Cards\png\2_of_hearts.png" />
+    <None Remove="Assets\Cards\png\2_of_spades.png" />
+    <None Remove="Assets\Cards\png\3_of_clubs.png" />
+    <None Remove="Assets\Cards\png\3_of_diamonds.png" />
+    <None Remove="Assets\Cards\png\3_of_hearts.png" />
+    <None Remove="Assets\Cards\png\3_of_spades.png" />
+    <None Remove="Assets\Cards\png\4_of_clubs.png" />
+    <None Remove="Assets\Cards\png\4_of_diamonds.png" />
+    <None Remove="Assets\Cards\png\4_of_hearts.png" />
+    <None Remove="Assets\Cards\png\4_of_spades.png" />
+    <None Remove="Assets\Cards\png\5_of_clubs.png" />
+    <None Remove="Assets\Cards\png\5_of_diamonds.png" />
+    <None Remove="Assets\Cards\png\5_of_hearts.png" />
+    <None Remove="Assets\Cards\png\5_of_spades.png" />
+    <None Remove="Assets\Cards\png\6_of_clubs.png" />
+    <None Remove="Assets\Cards\png\6_of_diamonds.png" />
+    <None Remove="Assets\Cards\png\6_of_hearts.png" />
+    <None Remove="Assets\Cards\png\6_of_spades.png" />
+    <None Remove="Assets\Cards\png\7_of_clubs.png" />
+    <None Remove="Assets\Cards\png\7_of_diamonds.png" />
+    <None Remove="Assets\Cards\png\7_of_hearts.png" />
+    <None Remove="Assets\Cards\png\7_of_spades.png" />
+    <None Remove="Assets\Cards\png\8_of_clubs.png" />
+    <None Remove="Assets\Cards\png\8_of_diamonds.png" />
+    <None Remove="Assets\Cards\png\8_of_hearts.png" />
+    <None Remove="Assets\Cards\png\8_of_spades.png" />
+    <None Remove="Assets\Cards\png\9_of_clubs.png" />
+    <None Remove="Assets\Cards\png\9_of_diamonds.png" />
+    <None Remove="Assets\Cards\png\9_of_hearts.png" />
+    <None Remove="Assets\Cards\png\9_of_spades.png" />
+    <None Remove="Assets\Cards\png\ace_of_clubs.png" />
+    <None Remove="Assets\Cards\png\ace_of_diamonds.png" />
+    <None Remove="Assets\Cards\png\ace_of_hearts.png" />
+    <None Remove="Assets\Cards\png\ace_of_spades.png" />
+    <None Remove="Assets\Cards\png\back%402x.png" />
+    <None Remove="Assets\Cards\png\back.png" />
+    <None Remove="Assets\Cards\png\black_joker.png" />
+    <None Remove="Assets\Cards\png\jack_of_clubs.png" />
+    <None Remove="Assets\Cards\png\jack_of_diamonds.png" />
+    <None Remove="Assets\Cards\png\jack_of_hearts.png" />
+    <None Remove="Assets\Cards\png\jack_of_spades.png" />
+    <None Remove="Assets\Cards\png\king_of_clubs.png" />
+    <None Remove="Assets\Cards\png\king_of_diamonds.png" />
+    <None Remove="Assets\Cards\png\king_of_hearts.png" />
+    <None Remove="Assets\Cards\png\king_of_spades.png" />
+    <None Remove="Assets\Cards\png\queen_of_clubs.png" />
+    <None Remove="Assets\Cards\png\queen_of_diamonds.png" />
+    <None Remove="Assets\Cards\png\queen_of_hearts.png" />
+    <None Remove="Assets\Cards\png\queen_of_spades.png" />
+    <None Remove="Assets\Cards\png\red_joker.png" />
+    <None Remove="View\background.png" />
+    <None Remove="View\bgg.jpg" />
+    <None Remove="View\mainbg.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Assets\Cards\png\10_of_clubs.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\10_of_diamonds.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\10_of_hearts.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\10_of_spades.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\2_of_clubs.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\2_of_diamonds.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\2_of_hearts.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\2_of_spades.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\3_of_clubs.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\3_of_diamonds.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\3_of_hearts.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\3_of_spades.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\4_of_clubs.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\4_of_diamonds.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\4_of_hearts.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\4_of_spades.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\5_of_clubs.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\5_of_diamonds.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\5_of_hearts.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\5_of_spades.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\6_of_clubs.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\6_of_diamonds.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\6_of_hearts.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\6_of_spades.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\7_of_clubs.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\7_of_diamonds.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\7_of_hearts.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\7_of_spades.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\8_of_clubs.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\8_of_diamonds.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\8_of_hearts.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\8_of_spades.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\9_of_clubs.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\9_of_diamonds.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\9_of_hearts.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\9_of_spades.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\ace_of_clubs.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\ace_of_diamonds.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\ace_of_hearts.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\ace_of_spades.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\back.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\back@2x.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\black_joker.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\jack_of_clubs.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\jack_of_diamonds.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\jack_of_hearts.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\jack_of_spades.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\king_of_clubs.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\king_of_diamonds.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\king_of_hearts.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\king_of_spades.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\queen_of_clubs.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\queen_of_diamonds.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\queen_of_hearts.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\queen_of_spades.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\Cards\png\red_joker.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="View\background.png" />
+    <Resource Include="View\bgg.jpg" />
+    <Resource Include="View\mainbg.jpg" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StackAndConquerOfficial", "StackAndConquerOfficial\StackAndConquerOfficial.csproj", "{461D9002-92F3-4B4C-874D-7210E126CC23}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{461D9002-92F3-4B4C-874D-7210E126CC23}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{461D9002-92F3-4B4C-874D-7210E126CC23}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{461D9002-92F3-4B4C-874D-7210E126CC23}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{461D9002-92F3-4B4C-874D-7210E126CC23}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0F734374-5DB8-465E-99E6-9F6252456BDF}
+	EndGlobalSection
+EndGlobal

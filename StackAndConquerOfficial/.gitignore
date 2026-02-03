@@ -1,0 +1,9 @@
+﻿# Ignore Visual Studio folder
+.vs/
+*.user
+*.suo
+*.cache
+
+# Ignore build artifacts
+bin/
+obj/
